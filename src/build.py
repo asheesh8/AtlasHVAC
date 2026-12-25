@@ -55,12 +55,12 @@ def page(fn, title, desc, body, cur="", ld=None):
         body = body[:i] + bd + body[i:] if i > 0 and body[i:].count('<section') == 1 else body
     ldtag = f'<script type="application/ld+json">{json.dumps(ld)}</script>' if ld else ""
     doc = f'''<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<script>try{{var t=localStorage.getItem("atlas-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}}catch(e){{}}</script>
+<script>try{{if(localStorage.getItem("atlas-theme")==="dark")document.documentElement.dataset.theme="dark"}}catch(e){{}}</script>
 <title>{title}</title>
 <meta name="claude:search" content="Preview of the new Atlas HVAC website. Atlas HVAC installs and services heat pumps, boilers and water heaters for homes in central and northern Vermont. Black, barn red and brass pages with job photos, service list, town map and a quote request form. Contractor website draft.">
 <meta name="description" content="{html.escape(desc)}">
