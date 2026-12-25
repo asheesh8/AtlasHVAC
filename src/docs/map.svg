@@ -1,0 +1,32 @@
+<svg class="vt pm" viewBox="0 0 1326 900" role="img" aria-labelledby="vt-title vt-desc"><title id="vt-title">Painted map of the Vermont towns Atlas HVAC works in most often</title><desc id="vt-desc">Twenty towns marked on a painted winter map of Vermont: eight around Burlington on Lake Champlain, plus St. Albans, Swanton and Milton to the north, Stowe, Morrisville, Waterbury, Montpelier, Barre and Northfield in the middle, St. Johnsbury and Lyndon to the east, and Middlebury to the south.</desc>
+<image href="img/paint/vtmap.webp" x="330" y="0" width="986" height="900"/>
+<path class="lead l0" d="M294 368L473 369"/>
+<path class="lead l1" d="M294 414L496 385"/>
+<path class="lead l2" d="M294 184L504 324"/>
+<path class="lead l3" d="M294 230L554 345"/>
+<path class="lead l4" d="M294 322L522 360"/>
+<path class="lead l6" d="M294 460L543 396"/>
+<path class="lead l9" d="M294 276L486 359"/>
+<path class="lead l11" d="M294 506L465 433"/>
+<circle class="d c d0" cx="472.9" cy="369.3" r="7"/><text class="t g t0" x="284" y="378" text-anchor="end">Burlington</text>
+<circle class="d c d1" cx="495.7" cy="385.5" r="7"/><text class="t g t1" x="284" y="424" text-anchor="end">South Burlington</text>
+<circle class="d c d2" cx="503.9" cy="323.7" r="7"/><text class="t g t2" x="284" y="194" text-anchor="end">Colchester</text>
+<circle class="d c d3" cx="553.8" cy="345.2" r="7"/><text class="t g t3" x="284" y="240" text-anchor="end">Essex</text>
+<circle class="d c d4" cx="521.8" cy="359.9" r="7"/><text class="t g t4" x="284" y="332" text-anchor="end">Essex Junction</text>
+<circle class="d d5" cx="522.3" cy="259.2" r="9"/><text class="t m t5" x="538.3" y="269.2" text-anchor="start">Milton</text>
+<circle class="d c d6" cx="542.7" cy="395.5" r="7"/><text class="t g t6" x="284" y="470" text-anchor="end">Williston</text>
+<circle class="d d7" cx="494.7" cy="679.0" r="9"/><text class="t m t7" x="510.7" y="689.0" text-anchor="start">Middlebury</text>
+<circle class="d d8" cx="816.7" cy="556.7" r="9"/><text class="t m t8" x="832.7" y="576.7" text-anchor="start">Barre</text>
+<circle class="d c d9" cx="485.5" cy="359.3" r="7"/><text class="t g t9" x="284" y="286" text-anchor="end">Winooski</text>
+<circle class="d d10" cx="781.4" cy="514.4" r="9"/><text class="t m t10" x="797.4" y="516.4" text-anchor="start">Montpelier</text>
+<circle class="d c d11" cx="465.2" cy="433.1" r="7"/><text class="t g t11" x="284" y="516" text-anchor="end">Shelburne</text>
+<circle class="d d12" cx="1052.5" cy="407.6" r="9"/><text class="t m t12" x="1068.5" y="417.6" text-anchor="start">St. Johnsbury</text>
+<circle class="d d13" cx="535.4" cy="144.4" r="9"/><text class="t m t13" x="551.4" y="154.4" text-anchor="start">St. Albans</text>
+<circle class="d d14" cx="515.5" cy="72.5" r="9"/><text class="t m t14" x="531.5" y="82.5" text-anchor="start">Swanton</text>
+<circle class="d d15" cx="741.7" cy="587.6" r="9"/><text class="t m t15" x="725.7" y="597.6" text-anchor="end">Northfield</text>
+<circle class="d d16" cx="770.2" cy="311.6" r="9"/><text class="t m t16" x="786.2" y="321.6" text-anchor="start">Morrisville</text>
+<circle class="d d17" cx="1058.4" cy="330.4" r="9"/><text class="t m t17" x="1074.4" y="340.4" text-anchor="start">Lyndon</text>
+<circle class="d d18" cx="693.7" cy="462.0" r="9"/><text class="t m t18" x="709.7" y="472.0" text-anchor="start">Waterbury</text>
+<circle class="d d19" cx="728.1" cy="376.7" r="9"/><text class="t m t19" x="744.1" y="386.7" text-anchor="start">Stowe</text>
+<text class="nb" x="284" y="132" text-anchor="end">Around Burlington</text>
+</svg>
