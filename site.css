@@ -902,3 +902,6 @@ figure.proof img{width:100%;max-width:360px;height:auto;display:block}
 .job-feature figcaption .tag,.job figcaption .tag,figcaption .tag{display:table;margin:0 0 6px}}
 .menu nav{border-radius:0 0 22px 22px;box-shadow:0 34px 44px -22px rgba(30,12,8,.32);border-bottom:1px solid var(--h-rule)}
 .menu nav a:last-child{border-bottom:0}
+/* snow on phones in light mode too; no pause control */
+.vid-pause{display:none!important}
+@media (max-width:820px) and (prefers-reduced-motion:no-preference){.hero-snow{display:block}}

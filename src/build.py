@@ -126,7 +126,6 @@ home = f'''
 <section class="hero dark">
   <video class="hero-vid" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1" width="1600" height="534"><source src="img/paint/hero-snow.mp4" type="video/mp4"></video>
   <canvas class="hero-snow" aria-hidden="true"></canvas>
-  <button class="vid-pause" type="button" id="vid-pause" aria-pressed="false" hidden>Pause the snow</button>
   <div class="wrap">
     <div class="hero-copy">
       <p class="label">Central &amp; northern Vermont</p>
